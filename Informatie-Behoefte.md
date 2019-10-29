@@ -1,4 +1,9 @@
 Informatiebehoefte
+Versiebeheer
+
+| Versie  | Datum | Opmerking | Auteur | Definitief |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 0.1 | 29-10-2019 | Maken Informatie Behoefte | Jasper Spillenaar | Niet Definitief  |
 
 VERSIEBEHEER
 
@@ -31,19 +36,18 @@ DOELGROEP(EN)
 
 De applicatie gaat gebruikt worden door zowel de klanten als de werknemers van Excellent Taste. Hierin ziet u een tabel met zowel gegevens van de klant als gegevens van de medewerkers.
 
-Functie	Naam 	Email	Telefoon Nummer
-Eigenaar	L. Verhoeven	Lverhoeven@excellenttaste.com
-06 00 00 00 01
-Projectleider	D. van Boven	Dboven@newapps.com
-06 00 00 00 02
-Chef?	-	-	-
-Barman?	-	-	-
-Ober1?	-	-	-
-Ober2?	-	-	-
-Ober3?	-	-	-
-Klant	Niet Bekend	Niet Bekend	Niet Bekend
-Programmeur	J. Spillenaar	Jspillenaar@newapps.com
-06 00 00 00 03
+
+|Functie|Naam|Email|Telefoon Nummer|
+|---|---|---|---|
+|Eigenaar|L. Verhoeven|Lverhoeven@excellenttaste.com|06 00 00 00 01|
+|Projectleider|D. van Boven|Dboven@newapps.com|06 00 00 00 02|
+Chef?	
+Barman?
+Ober1?
+Ober2?
+Ober3?
+|Klant|Niet Bekend|Niet Bekend|Niet Bekend|
+|Programmeur|J. Spillenaar|Jspillenaar@newapps.com|06 00 00 00 03|
 
 VORMGEVING
  
