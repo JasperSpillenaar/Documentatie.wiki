@@ -11,7 +11,7 @@ Te Gebruiken Hardware:
 | Besturingssysteem | Windows 10 |
 | IDE | PHPStorm 2019.2 |
 | Ondersteunende frameworks en servers | Symfony 4.0 + Composer |
-| Database | MySQL |
+| Database | Xampp |
 | Webserver | Xampp |
 | Online tools | Figma.com + Draw.io |
 | Browsers | Google Chrome + Edge + Firefox + Opera|
