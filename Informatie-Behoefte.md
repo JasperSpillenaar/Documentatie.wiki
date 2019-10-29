@@ -67,17 +67,3 @@ Over neemt bestelling op:
 De ober klikt op de tafel waarvan hij/zij de bestelling wilt opnemen. Vervolgens vult de ober de bestelling in en klikt op opslaan. Hierdoor gaat de drank naar de bar en de gerechten naar de keuken. 
 
 OVERIG
-
-	Must Have	Should Have	Could Have 	Won’t Have
-Inlog Pagina				
-	Inlog systeem		Forgot password	
-Registreer Pagina				
-	Registreer systeem			
-Home pagina				
-Contact pagina				
-Reserveer pagina				
-	Reservatie systeem			
-	Mail systeem			
-Bestelling pagina				
-	Bestelling opnemen functie	
-
